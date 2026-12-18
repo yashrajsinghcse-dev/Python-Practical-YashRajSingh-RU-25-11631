@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<StudentETLReport threshold="60.0">
+  <Summary>
+    <TotalRecords>10</TotalRecords>
+    <MeanScore>79.85</MeanScore>
+    <MinScore>64.5</MinScore>
+    <MaxScore>94.0</MaxScore>
+    <BranchCounts>
+      <Branch name="AI">3</Branch>
+      <Branch name="CSE">4</Branch>
+      <Branch name="ECE">2</Branch>
+      <Branch name="ME">1</Branch>
+    </BranchCounts>
+  </Summary>
+  <Students>
+    <Student id="S001">
+      <Name>Aarav Sharma</Name>
+      <Branch>CSE</Branch>
+      <Score>91.50</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S002">
+      <Name>Diya Patel</Name>
+      <Branch>CSE</Branch>
+      <Score>78.00</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S003">
+      <Name>Rohan Verma</Name>
+      <Branch>AI</Branch>
+      <Score>84.50</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S005">
+      <Name>Kabir Mehta</Name>
+      <Branch>ME</Branch>
+      <Score>67.50</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S006">
+      <Name>Ananya Iyer</Name>
+      <Branch>CSE</Branch>
+      <Score>94.00</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S007">
+      <Name>Vikram Joshi</Name>
+      <Branch>AI</Branch>
+      <Score>73.00</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S008">
+      <Name>Priya Gupta</Name>
+      <Branch>ECE</Branch>
+      <Score>81.50</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S010">
+      <Name>Meera Kulkarni</Name>
+      <Branch>AI</Branch>
+      <Score>88.00</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S011">
+      <Name>Siddharth Das</Name>
+      <Branch>CSE</Branch>
+      <Score>64.50</Score>
+      <Status>Active</Status>
+    </Student>
+    <Student id="S012">
+      <Name>Neha Bansal</Name>
+      <Branch>ECE</Branch>
+      <Score>76.00</Score>
+      <Status>Active</Status>
+    </Student>
+  </Students>
+</StudentETLReport>

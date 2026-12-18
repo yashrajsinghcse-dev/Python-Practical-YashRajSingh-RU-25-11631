@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student ETL Report - Yash Raj Singh (RU-25-11631)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f6f9;
+            color: #1f2937;
+            margin: 0;
+            padding: 32px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+            padding: 28px 32px;
+        }
+        h1 {
+            margin-top: 0;
+            color: #1d4ed8;
+            font-size: 24px;
+        }
+        .meta {
+            color: #4b5563;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        .stat-card {
+            background: #eff6ff;
+            border-left: 4px solid #2563eb;
+            padding: 12px 14px;
+            border-radius: 6px;
+        }
+        .stat-label {
+            font-size: 12px;
+            color: #374151;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+        .stat-value {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1e3a8a;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        th {
+            background: #1e3a8a;
+            color: #ffffff;
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        .num {
+            text-align: right;
+            font-variant-numeric: tabular-nums;
+        }
+        .badge {
+            background: #dcfce7;
+            color: #166534;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .footer {
+            margin-top: 18px;
+            font-size: 13px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Structured Student ETL Report</h1>
+        <div class="meta">
+            Student: <strong>Yash Raj Singh</strong> | Roll Number: <strong>RU-25-11631</strong> |
+            Filter Threshold: <strong>Score &ge; 60.0</strong>
+        </div>
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-label">Filtered Records</div>
+                <div class="stat-value">10</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Mean Score</div>
+                <div class="stat-value">79.85</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Min Score</div>
+                <div class="stat-value">64.50</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Max Score</div>
+                <div class="stat-value">94.00</div>
+            </div>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Branch</th>
+                    <th class="num">Score</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+            <tr><td>S001</td><td>Aarav Sharma</td><td>CSE</td><td class='num'>91.50</td><td><span class='badge'>Active</span></td></tr>
+            <tr><td>S002</td><td>Diya Patel</td><td>CSE</td><td class='num'>78.00</td><td><span class='badge'>Active</span></td></tr>
+            <tr><td>S003</td><td>Rohan Verma</td><td>AI</td><td class='num'>84.50</td><td><span class='badge'>Active</span></td></tr>
+            <tr><td>S005</td><td>Kabir Mehta</td><td>ME</td><td class='num'>67.50</td><td><span class='badge'>Active</span></td></tr>
+            <tr><td>S006</td><td>Ananya Iyer</td><td>CSE</td><td class='num'>94.00</td><td><span class='badge'>Active</span></td></tr>
+            <tr><td>S007</td><td>Vikram Joshi</td><td>AI</td><td class='num'>73.00</td><td><span class='badge'>Active</span></td></tr>
+            <tr><td>S008</td><td>Priya Gupta</td><td>ECE</td><td class='num'>81.50</td><td><span class='badge'>Active</span></td></tr>
+            <tr><td>S010</td><td>Meera Kulkarni</td><td>AI</td><td class='num'>88.00</td><td><span class='badge'>Active</span></td></tr>
+            <tr><td>S011</td><td>Siddharth Das</td><td>CSE</td><td class='num'>64.50</td><td><span class='badge'>Active</span></td></tr>
+            <tr><td>S012</td><td>Neha Bansal</td><td>ECE</td><td class='num'>76.00</td><td><span class='badge'>Active</span></td></tr>
+            </tbody>
+        </table>
+        <div class="footer">
+            Branch Counts (Filtered): AI: 3, CSE: 4, ECE: 2, ME: 1
+        </div>
+    </div>
+</body>
+</html>

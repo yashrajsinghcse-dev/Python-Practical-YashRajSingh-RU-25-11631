@@ -1,0 +1,1 @@
+[2026-12-18 22:26:39] Analyzed 'server.log' | Lines=22 | INFO=13 | WARNING=5 | ERROR=4

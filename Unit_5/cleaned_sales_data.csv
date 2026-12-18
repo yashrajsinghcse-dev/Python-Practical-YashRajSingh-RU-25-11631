@@ -1,0 +1,17 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales,Discount_Applied,Net_Sales
+ORD1001,2026-01-05,North,Electronics,Laptop,3.0,52000.0,156000.0,7800.0,148200.0
+ORD1002,2026-01-08,South,Accessories,Wireless Mouse,12.0,850.0,10200.0,0.0,10200.0
+ORD1003,2026-01-12,East,Furniture,Office Chair,4.0,7500.0,30000.0,0.0,30000.0
+ORD1004,2026-01-15,West,Electronics,Monitor,5.0,14500.0,72500.0,2175.0,70325.0
+ORD1005,2026-01-18,East,Accessories,Mechanical Keyboard,6.0,3200.0,19200.0,0.0,19200.0
+ORD1006,2026-01-22,North,Electronics,Tablet,4.5,24000.0,108000.0,0.0,108000.0
+ORD1007,2026-01-25,South,Furniture,Study Desk,2.0,11500.0,23000.0,0.0,23000.0
+ORD1008,2026-02-02,East,Accessories,USB-C Hub,10.0,1800.0,18000.0,0.0,18000.0
+ORD1009,2026-02-06,West,Electronics,Headphones,7.0,9500.0,66500.0,0.0,66500.0
+ORD1010,2026-02-10,North,Furniture,Bookshelf,3.0,6800.0,20400.0,0.0,20400.0
+ORD1011,2026-02-14,South,Electronics,Smartphone,4.0,31000.0,124000.0,4960.0,119040.0
+ORD1012,2026-02-18,East,Electronics,Laptop,2.0,52000.0,104000.0,0.0,104000.0
+ORD1013,2026-02-21,West,Accessories,Webcam,8.0,2600.0,20800.0,0.0,20800.0
+ORD1014,2026-02-25,North,Accessories,Laptop Stand,4.5,1500.0,6750.0,0.0,6750.0
+ORD1015,2026-03-01,South,Electronics,Smartwatch,5.0,9500.0,47500.0,0.0,47500.0
+ORD1016,2026-03-04,East,Furniture,Ergonomic Chair,3.0,13200.0,39600.0,0.0,39600.0

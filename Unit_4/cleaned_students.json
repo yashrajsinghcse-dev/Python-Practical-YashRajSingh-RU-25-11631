@@ -1,0 +1,92 @@
+{
+    "metadata": {
+        "student_name": "Yash Raj Singh",
+        "roll_number": "RU-25-11631",
+        "score_threshold": 60.0,
+        "generated_at": "2026-12-18 22:26:39"
+    },
+    "summary": {
+        "total_records": 10,
+        "mean_score": 79.85,
+        "min_score": 64.5,
+        "max_score": 94.0,
+        "branch_counts": {
+            "AI": 3,
+            "CSE": 4,
+            "ECE": 2,
+            "ME": 1
+        }
+    },
+    "records": [
+        {
+            "ID": "S001",
+            "Name": "Aarav Sharma",
+            "Branch": "CSE",
+            "Score": 91.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S002",
+            "Name": "Diya Patel",
+            "Branch": "CSE",
+            "Score": 78.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S003",
+            "Name": "Rohan Verma",
+            "Branch": "AI",
+            "Score": 84.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S005",
+            "Name": "Kabir Mehta",
+            "Branch": "ME",
+            "Score": 67.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S006",
+            "Name": "Ananya Iyer",
+            "Branch": "CSE",
+            "Score": 94.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S007",
+            "Name": "Vikram Joshi",
+            "Branch": "AI",
+            "Score": 73.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S008",
+            "Name": "Priya Gupta",
+            "Branch": "ECE",
+            "Score": 81.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S010",
+            "Name": "Meera Kulkarni",
+            "Branch": "AI",
+            "Score": 88.0,
+            "Status": "Active"
+        },
+        {
+            "ID": "S011",
+            "Name": "Siddharth Das",
+            "Branch": "CSE",
+            "Score": 64.5,
+            "Status": "Active"
+        },
+        {
+            "ID": "S012",
+            "Name": "Neha Bansal",
+            "Branch": "ECE",
+            "Score": 76.0,
+            "Status": "Active"
+        }
+    ]
+}

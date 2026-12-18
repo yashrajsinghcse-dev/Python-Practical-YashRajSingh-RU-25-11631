@@ -1,0 +1,19 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price
+ORD1001,2026-01-05,North,Electronics,Laptop,3,52000
+ORD1002,2026-01-08,South,Accessories,Wireless Mouse,12,850
+ORD1003,2026-01-12,East,Furniture,Office Chair,4,7500
+ORD1004,2026-01-15,West,Electronics,Monitor,5,14500
+ORD1005,2026-01-18,,Accessories,Mechanical Keyboard,6,3200
+ORD1006,2026-01-22,North,Electronics,Tablet,,24000
+ORD1007,2026-01-25,South,Furniture,Study Desk,2,11500
+ORD1008,2026-02-02,East,Accessories,USB-C Hub,10,1800
+ORD1009,2026-02-06,West,,Headphones,7,
+ORD1010,2026-02-10,North,Furniture,Bookshelf,3,6800
+ORD1011,2026-02-14,South,Electronics,Smartphone,4,31000
+ORD1012,2026-02-18,East,Electronics,Laptop,2,52000
+ORD1013,2026-02-21,West,Accessories,Webcam,8,2600
+ORD1014,2026-02-25,North,Accessories,Laptop Stand,,1500
+ORD1015,2026-03-01,South,Electronics,Smartwatch,5,9500
+ORD1016,2026-03-04,East,Furniture,Ergonomic Chair,3,13200
+ORD1002,2026-01-08,South,Accessories,Wireless Mouse,12,850
+ORD1011,2026-02-14,South,Electronics,Smartphone,4,31000
